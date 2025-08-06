@@ -1,0 +1,10 @@
+ /* Registration */
+ form input{
+  @apply w-full p-2 my-2 rounded-md border border-primary outline-none;
+ }
+ form button{
+  @apply w-full p-2 my-2 rounded-md bg-primary text-white
+ } 
+ .main-btn{
+    @apply w-full p-2 my-2 rounded-md bg-primary text-white text-center
+ }
